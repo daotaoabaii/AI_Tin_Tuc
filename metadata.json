@@ -1,0 +1,5 @@
+{
+  "name": "Tổng hợp tin tức từ báo chí",
+  "description": "Một trợ lý trò chuyện được hỗ trợ bởi AI, được thiết kế để tìm kiếm và tóm tắt tin tức từ các trang báo điện tử Việt Nam. Hãy đặt câu hỏi bằng tiếng Việt để nhận được câu trả lời ngắn gọn, chính xác và chuyên nghiệp, dựa trên những thông tin mới nhất.",
+  "requestFramePermissions": []
+}
